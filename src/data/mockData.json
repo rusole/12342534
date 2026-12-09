@@ -1,0 +1,147 @@
+{
+  "variantA": {
+    "companyName": "ООО «СтепМаркет»",
+    "catalogTitle": "Каталог обуви",
+    "users": [
+      { "id": 1, "login": "client1", "full_name": "Иванов Алексей Сергеевич", "role_code": "client", "role_name": "Клиент" },
+      { "id": 2, "login": "client2", "full_name": "Смирнова Елена Дмитриевна", "role_code": "client", "role_name": "Клиент" },
+      { "id": 3, "login": "manager1", "full_name": "Петров Максим Андреевич", "role_code": "manager", "role_name": "Менеджер" },
+      { "id": 4, "login": "admin1", "full_name": "Козлова Ольга Викторовна", "role_code": "admin", "role_name": "Администратор" }
+    ],
+    "categories": [
+      { "id": 1, "name": "Кроссовки" },
+      { "id": 2, "name": "Ботинки" },
+      { "id": 3, "name": "Туфли" },
+      { "id": 4, "name": "Сандалии" }
+    ],
+    "products": [
+      {
+        "id": 1,
+        "name": "Кроссовки беговые AirRun",
+        "category_id": 1,
+        "category_name": "Кроссовки",
+        "manufacturer_name": "StepPro",
+        "composition": "Сетка, полиуретан, EVA-подошва",
+        "description": "Лёгкие беговые кроссовки с амортизирующей подошвой для города и зала.",
+        "base_price": 5600,
+        "image": "/airrun.png",
+        "variants": [
+          { "id": 101, "size": "40", "quantity": 3 },
+          { "id": 102, "size": "41", "quantity": 4 },
+          { "id": 103, "size": "42", "quantity": 5 },
+          { "id": 104, "size": "43", "quantity": 0 }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Ботинки зимние Nordic Boot",
+        "category_id": 2,
+        "category_name": "Ботинки",
+        "manufacturer_name": "Ralf Ringer",
+        "composition": "Натуральная кожа, натуральный мех, ТЭП",
+        "description": "Утеплённые зимние ботинки с противоскользящим протектором.",
+        "base_price": 11200,
+        "image": "/nordic_boot.png",
+        "variants": [
+          { "id": 201, "size": "41", "quantity": 1 },
+          { "id": 202, "size": "42", "quantity": 2 },
+          { "id": 203, "size": "43", "quantity": 0 }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Туфли Classic Derby",
+        "category_id": 3,
+        "category_name": "Туфли",
+        "manufacturer_name": "Rieker",
+        "composition": "Натуральная кожа, текстильная подкладка",
+        "description": "Классические дерби для офиса и деловых встреч.",
+        "base_price": 7600,
+        "image": "/airrun.png",
+        "variants": [
+          { "id": 301, "size": "40", "quantity": 2 },
+          { "id": 302, "size": "42", "quantity": 3 }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Кроссовки треккинговые Urban Trail",
+        "category_id": 1,
+        "category_name": "Кроссовки",
+        "manufacturer_name": "Salomon",
+        "composition": "Мембрана Gore-Tex, синтетика, резина",
+        "description": "Влагозащитные кроссовки для пересечённой местности и походов.",
+        "base_price": 12800,
+        "image": "/nordic_boot.png",
+        "variants": [
+          { "id": 401, "size": "39", "quantity": 2 },
+          { "id": 402, "size": "40", "quantity": 4 },
+          { "id": 403, "size": "41", "quantity": 3 }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Сандалии Breeze Comfort",
+        "category_id": 4,
+        "category_name": "Сандалии",
+        "manufacturer_name": "Rieker",
+        "composition": "Нубук, анатомическая стелька, полиуретан",
+        "description": "Летние сандалии с регулируемыми ремешками для длительных прогулок.",
+        "base_price": 4600,
+        "image": "/airrun.png",
+        "variants": [
+          { "id": 501, "size": "38", "quantity": 2 },
+          { "id": 502, "size": "39", "quantity": 0 }
+        ]
+      }
+    ],
+    "orders": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "client_full_name": "Иванов Алексей Сергеевич",
+        "order_date": "2026-10-15",
+        "items": [
+          {
+            "id": 1001,
+            "variant_id": 402,
+            "product_id": 4,
+            "product_name": "Кроссовки треккинговые Urban Trail",
+            "manufacturer_name": "Salomon",
+            "size": "40",
+            "quantity": 1,
+            "unit_price": 12800
+          },
+          {
+            "id": 1002,
+            "variant_id": 501,
+            "product_id": 5,
+            "product_name": "Сандалии Breeze Comfort",
+            "manufacturer_name": "Rieker",
+            "size": "38",
+            "quantity": 1,
+            "unit_price": 4600
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "user_id": 2,
+        "client_full_name": "Смирнова Елена Дмитриевна",
+        "order_date": "2026-09-12",
+        "items": [
+          {
+            "id": 1003,
+            "variant_id": 101,
+            "product_id": 1,
+            "product_name": "Кроссовки беговые AirRun",
+            "manufacturer_name": "StepPro",
+            "size": "40",
+            "quantity": 1,
+            "unit_price": 5600
+          }
+        ]
+      }
+    ]
+  }
+}
